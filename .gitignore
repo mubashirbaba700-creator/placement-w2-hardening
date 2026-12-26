@@ -1,0 +1,10 @@
+# Local test TLS certificates (do not commit real keys)
+certs/
+*.pem
+*.key
+
+# Node / build artifacts if testing locally
+node_modules/
+dist/
+.env
+.env.*
