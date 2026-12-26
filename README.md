@@ -1,0 +1,1 @@
+# placement-w2-hardening
